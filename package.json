@@ -1,0 +1,28 @@
+{
+  "name": "pgats-performance-k6",
+  "version": "1.0.0",
+  "description": "Testes de performance com k6 na E-commerce Performance Lab API (API incluída no repositório)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest --runInBand tests/api.test.js",
+    "k6:smoke": "k6 run -e PERFIL=smoke tests/ecommerce.js",
+    "k6:carga": "k6 run --out web-dashboard=export=relatorios/dashboard-ecommerce.html tests/ecommerce.js",
+    "k6:bonus:products": "k6 run -e ENDPOINT=products --out web-dashboard=export=relatorios/bonus-products.html tests/bonus.js",
+    "k6:bonus:search": "k6 run -e ENDPOINT=search --out web-dashboard=export=relatorios/bonus-search.html tests/bonus.js",
+    "k6:bonus:orders": "k6 run -e ENDPOINT=orders --out web-dashboard=export=relatorios/bonus-orders.html tests/bonus.js",
+    "k6:bonus:checkout": "k6 run -e ENDPOINT=checkout --out web-dashboard=export=relatorios/bonus-checkout.html tests/bonus.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.9",
+    "supertest": "^7.0.0"
+  }
+}
