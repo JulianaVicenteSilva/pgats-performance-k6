@@ -1,0 +1,311 @@
+
+> pgats-performance-k6@1.0.0 k6:bonus:orders
+> k6 run -e ENDPOINT=orders --out web-dashboard=export=relatorios/bonus-orders.html tests/bonus.js
+
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: tests/bonus.js
+ web dashboard: http://127.0.0.1:5665
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 150 max VUs, 1m40s max duration (incl. graceful stop):
+              * bonus_modelo_aberto: Up to 70.00 iterations/s for 1m10s over 3 stages (maxVUs: 100-150, exec: bonus, gracefulStop: 30s)
+
+
+Run                   [ 100% ] setup()
+bonus_modelo_aberto   [   0% ]
+
+Run                   [ 100% ] setup()
+bonus_modelo_aberto   [   0% ]
+
+Run                   [ 100% ] setup()
+bonus_modelo_aberto   [   0% ]
+
+Run                   [ 100% ] setup()
+bonus_modelo_aberto   [   0% ]
+
+Run                   [ 100% ] setup()
+bonus_modelo_aberto   [   0% ]
+
+Run                   [ 100% ] setup()
+bonus_modelo_aberto   [   0% ]
+
+Run                   [ 100% ] setup()
+bonus_modelo_aberto   [   0% ]
+
+Run                   [ 100% ] setup()
+bonus_modelo_aberto   [   0% ]
+
+running (0m09.0s), 000/100 VUs, 10 complete and 0 interrupted iterations
+bonus_modelo_aberto   [   1% ] 000/100 VUs  0m01.0s/1m10s  12.77 iters/s
+
+running (0m10.0s), 001/100 VUs, 24 complete and 0 interrupted iterations
+bonus_modelo_aberto   [   3% ] 001/100 VUs  0m02.0s/1m10s  15.91 iters/s
+
+running (0m11.0s), 001/100 VUs, 41 complete and 0 interrupted iterations
+bonus_modelo_aberto   [   4% ] 001/100 VUs  0m03.0s/1m10s  18.84 iters/s
+
+running (0m12.0s), 002/100 VUs, 61 complete and 0 interrupted iterations
+bonus_modelo_aberto   [   6% ] 002/100 VUs  0m04.0s/1m10s  21.93 iters/s
+
+running (0m13.0s), 002/100 VUs, 84 complete and 0 interrupted iterations
+bonus_modelo_aberto   [   7% ] 002/100 VUs  0m05.0s/1m10s  24.88 iters/s
+
+running (0m14.0s), 001/100 VUs, 111 complete and 0 interrupted iterations
+bonus_modelo_aberto   [   9% ] 001/100 VUs  0m06.0s/1m10s  27.84 iters/s
+
+running (0m15.0s), 002/100 VUs, 140 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  10% ] 002/100 VUs  0m07.0s/1m10s  30.90 iters/s
+
+running (0m16.0s), 002/100 VUs, 172 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  11% ] 002/100 VUs  0m08.0s/1m10s  33.87 iters/s
+
+running (0m17.0s), 002/100 VUs, 207 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  13% ] 002/100 VUs  0m09.0s/1m10s  36.84 iters/s
+
+running (0m18.0s), 002/100 VUs, 246 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  14% ] 002/100 VUs  0m10.0s/1m10s  39.89 iters/s
+
+running (0m19.0s), 002/100 VUs, 287 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  16% ] 002/100 VUs  0m11.0s/1m10s  42.86 iters/s
+
+running (0m20.0s), 003/100 VUs, 331 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  17% ] 003/100 VUs  0m12.0s/1m10s  45.90 iters/s
+
+running (0m21.0s), 003/100 VUs, 378 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  19% ] 003/100 VUs  0m13.0s/1m10s  48.88 iters/s
+
+running (0m22.0s), 003/100 VUs, 428 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  20% ] 003/100 VUs  0m14.0s/1m10s  51.86 iters/s
+
+running (0m23.0s), 003/100 VUs, 482 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  21% ] 003/100 VUs  0m15.0s/1m10s  54.89 iters/s
+
+running (0m24.0s), 003/100 VUs, 538 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  23% ] 003/100 VUs  0m16.0s/1m10s  57.87 iters/s
+
+running (0m25.0s), 003/100 VUs, 597 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  24% ] 003/100 VUs  0m17.0s/1m10s  60.85 iters/s
+
+running (0m26.0s), 004/100 VUs, 659 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  26% ] 004/100 VUs  0m18.0s/1m10s  63.88 iters/s
+
+running (0m27.0s), 004/100 VUs, 724 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  27% ] 004/100 VUs  0m19.0s/1m10s  66.87 iters/s
+
+running (0m28.0s), 004/100 VUs, 793 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  29% ] 004/100 VUs  0m20.0s/1m10s  69.89 iters/s
+
+running (0m29.0s), 004/100 VUs, 863 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  30% ] 004/100 VUs  0m21.0s/1m10s  70.00 iters/s
+
+running (0m30.0s), 004/100 VUs, 933 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  31% ] 004/100 VUs  0m22.0s/1m10s  70.00 iters/s
+
+running (0m31.0s), 005/100 VUs, 1002 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  33% ] 005/100 VUs  0m23.0s/1m10s  70.00 iters/s
+
+running (0m32.0s), 004/100 VUs, 1073 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  34% ] 004/100 VUs  0m24.0s/1m10s  70.00 iters/s
+
+running (0m33.0s), 004/100 VUs, 1143 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  36% ] 004/100 VUs  0m25.0s/1m10s  70.00 iters/s
+
+running (0m34.0s), 005/100 VUs, 1212 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  37% ] 005/100 VUs  0m26.0s/1m10s  70.00 iters/s
+
+running (0m35.0s), 005/100 VUs, 1282 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  39% ] 005/100 VUs  0m27.0s/1m10s  70.00 iters/s
+
+running (0m36.0s), 004/100 VUs, 1353 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  40% ] 004/100 VUs  0m28.0s/1m10s  70.00 iters/s
+
+running (0m37.0s), 004/100 VUs, 1423 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  41% ] 004/100 VUs  0m29.0s/1m10s  70.00 iters/s
+
+running (0m38.0s), 005/100 VUs, 1492 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  43% ] 005/100 VUs  0m30.0s/1m10s  70.00 iters/s
+
+running (0m39.0s), 004/100 VUs, 1563 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  44% ] 004/100 VUs  0m31.0s/1m10s  70.00 iters/s
+
+running (0m40.0s), 005/100 VUs, 1632 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  46% ] 005/100 VUs  0m32.0s/1m10s  70.00 iters/s
+
+running (0m41.0s), 004/100 VUs, 1702 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  47% ] 004/100 VUs  0m33.0s/1m10s  70.00 iters/s
+
+running (0m42.0s), 004/100 VUs, 1773 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  49% ] 004/100 VUs  0m34.0s/1m10s  70.00 iters/s
+
+running (0m43.0s), 005/100 VUs, 1842 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  50% ] 005/100 VUs  0m35.0s/1m10s  70.00 iters/s
+
+running (0m44.0s), 005/100 VUs, 1912 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  51% ] 005/100 VUs  0m36.0s/1m10s  70.00 iters/s
+
+running (0m45.0s), 005/100 VUs, 1982 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  53% ] 005/100 VUs  0m37.0s/1m10s  70.00 iters/s
+
+running (0m46.0s), 005/100 VUs, 2052 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  54% ] 005/100 VUs  0m38.0s/1m10s  70.00 iters/s
+
+running (0m47.0s), 005/100 VUs, 2122 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  56% ] 005/100 VUs  0m39.0s/1m10s  70.00 iters/s
+
+running (0m48.0s), 004/100 VUs, 2193 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  57% ] 004/100 VUs  0m40.0s/1m10s  70.00 iters/s
+
+running (0m49.0s), 004/100 VUs, 2263 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  59% ] 004/100 VUs  0m41.0s/1m10s  70.00 iters/s
+
+running (0m50.0s), 004/100 VUs, 2333 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  60% ] 004/100 VUs  0m42.0s/1m10s  70.00 iters/s
+
+running (0m51.0s), 004/100 VUs, 2402 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  61% ] 004/100 VUs  0m43.0s/1m10s  70.00 iters/s
+
+running (0m52.0s), 005/100 VUs, 2472 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  63% ] 005/100 VUs  0m44.0s/1m10s  70.00 iters/s
+
+running (0m53.0s), 005/100 VUs, 2542 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  64% ] 005/100 VUs  0m45.0s/1m10s  70.00 iters/s
+
+running (0m54.0s), 004/100 VUs, 2613 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  66% ] 004/100 VUs  0m46.0s/1m10s  70.00 iters/s
+
+running (0m55.0s), 005/100 VUs, 2682 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  67% ] 005/100 VUs  0m47.0s/1m10s  70.00 iters/s
+
+running (0m56.0s), 005/100 VUs, 2752 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  69% ] 005/100 VUs  0m48.0s/1m10s  70.00 iters/s
+
+running (0m57.0s), 005/100 VUs, 2822 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  70% ] 005/100 VUs  0m49.0s/1m10s  70.00 iters/s
+
+running (0m58.0s), 004/100 VUs, 2893 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  71% ] 004/100 VUs  0m50.0s/1m10s  70.00 iters/s
+
+running (0m59.0s), 004/100 VUs, 2961 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  73% ] 004/100 VUs  0m51.0s/1m10s  66.64 iters/s
+
+running (1m00.0s), 004/100 VUs, 3026 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  74% ] 004/100 VUs  0m52.0s/1m10s  63.14 iters/s
+
+running (1m01.0s), 003/100 VUs, 3088 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  76% ] 003/100 VUs  0m53.0s/1m10s  59.66 iters/s
+
+running (1m02.0s), 003/100 VUs, 3146 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  77% ] 003/100 VUs  0m54.0s/1m10s  56.16 iters/s
+
+running (1m03.0s), 004/100 VUs, 3200 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  79% ] 004/100 VUs  0m55.0s/1m10s  52.62 iters/s
+
+running (1m04.0s), 002/100 VUs, 3252 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  80% ] 002/100 VUs  0m56.0s/1m10s  49.18 iters/s
+
+running (1m05.0s), 003/100 VUs, 3299 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  81% ] 003/100 VUs  0m57.0s/1m10s  45.63 iters/s
+
+running (1m06.0s), 003/100 VUs, 3343 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  83% ] 003/100 VUs  0m58.0s/1m10s  42.12 iters/s
+
+running (1m07.0s), 002/100 VUs, 3384 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  84% ] 002/100 VUs  0m59.0s/1m10s  38.66 iters/s
+
+running (1m08.0s), 002/100 VUs, 3421 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  86% ] 002/100 VUs  1m00.0s/1m10s  35.15 iters/s
+
+running (1m09.0s), 001/100 VUs, 3455 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  87% ] 001/100 VUs  1m01.0s/1m10s  31.69 iters/s
+
+running (1m10.0s), 001/100 VUs, 3485 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  89% ] 001/100 VUs  1m02.0s/1m10s  28.19 iters/s
+
+running (1m11.0s), 002/100 VUs, 3511 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  90% ] 002/100 VUs  1m03.0s/1m10s  24.61 iters/s
+
+running (1m12.0s), 002/100 VUs, 3534 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  91% ] 002/100 VUs  1m04.0s/1m10s  21.08 iters/s
+
+running (1m13.0s), 001/100 VUs, 3554 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  93% ] 001/100 VUs  1m05.0s/1m10s  17.65 iters/s
+
+running (1m14.0s), 001/100 VUs, 3570 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  94% ] 001/100 VUs  1m06.0s/1m10s  14.12 iters/s
+
+running (1m15.0s), 000/100 VUs, 3583 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  96% ] 000/100 VUs  1m07.0s/1m10s  10.75 iters/s
+
+running (1m16.0s), 000/100 VUs, 3592 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  97% ] 000/100 VUs  1m08.0s/1m10s  07.24 iters/s
+
+running (1m17.0s), 001/100 VUs, 3597 complete and 0 interrupted iterations
+bonus_modelo_aberto   [  99% ] 001/100 VUs  1m09.0s/1m10s  03.19 iters/s
+
+running (1m18.0s), 000/100 VUs, 3599 complete and 0 interrupted iterations
+bonus_modelo_aberto   [ 100% ] 000/100 VUs  1m10.0s/1m10s  01.32 iters/s
+
+
+  █ THRESHOLDS 
+
+    erros_aplicacao{endpoint:GET /orders}
+    ✗ 'rate<0.01' rate=24.06%
+
+    http_req_duration{endpoint:GET /orders}
+    ✓ 'avg<400' avg=58.11ms
+
+    http_req_failed{endpoint:GET /orders}
+    ✗ 'rate<0.01' rate=24.06%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 7798   99.969124/s
+    checks_succeeded...: 77.78% 6066 out of 7798
+    checks_failed......: 22.21% 1732 out of 7798
+
+    ✓ cadastro: status 201
+    ✓ cadastro: retorna o e-mail cadastrado
+    ✓ login: status 200
+    ✓ login: retorna token
+    ✗ GET /orders: status 2xx
+      ↳  75% — ✓ 2733 / ✗ 866
+    ✗ GET /orders: sem erro 5xx
+      ↳  75% — ✓ 2733 / ✗ 866
+
+    CUSTOM
+    erros_aplicacao................: 22.21% 866 out of 3899
+      { endpoint:GET /orders }.....: 24.06% 866 out of 3599
+    usuarios_cadastrados...........: 150    1.922976/s
+
+    HTTP
+    http_req_duration..............: avg=55.57ms min=1.17ms  med=58.12ms max=71.91ms p(90)=61.87ms p(95)=63.61ms
+      { endpoint:GET /orders }.....: avg=58.11ms min=49.55ms med=58.39ms max=71.91ms p(90)=62.06ms p(95)=63.87ms
+      { expected_response:true }...: avg=54.74ms min=1.17ms  med=57.88ms max=71.91ms p(90)=61.72ms p(95)=63.69ms
+    http_req_failed................: 22.20% 866 out of 3900
+      { endpoint:GET /orders }.....: 24.06% 866 out of 3599
+    http_reqs......................: 3900   49.997382/s
+
+    EXECUTION
+    iteration_duration.............: avg=58.71ms min=49.55ms med=59.02ms max=71.91ms p(90)=62.63ms p(95)=64.63ms
+    iterations.....................: 3599   46.13861/s
+    vus............................: 0      min=0           max=5  
+    vus_max........................: 100    min=100         max=100
+
+    NETWORK
+    data_received..................: 1.1 MB 14 kB/s
+    data_sent......................: 1.1 MB 14 kB/s
+
+
+
+
+running (1m18.0s), 000/100 VUs, 3599 complete and 0 interrupted iterations
+bonus_modelo_aberto ✓ [ 100% ] 000/100 VUs  1m10s  01.32 iters/s
+time="2026-12-12T14:18:53-03:00" level=error msg="thresholds on metrics 'erros_aplicacao{endpoint:GET /orders}, http_req_failed{endpoint:GET /orders}' have been crossed"

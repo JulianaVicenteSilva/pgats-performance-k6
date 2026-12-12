@@ -1,0 +1,1032 @@
+
+> pgats-performance-k6@1.0.0 k6:carga
+> k6 run --out web-dashboard=export=relatorios/dashboard-ecommerce.html tests/ecommerce.js
+
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: tests/ecommerce.js
+ web dashboard: http://127.0.0.1:5665
+        output: -
+
+     scenarios: (100.00%) 3 scenarios, 181 max VUs, 3m0s max duration (incl. graceful stop):
+              * catalogo_modelo_aberto: Up to 15.00 iterations/s for 2m30s over 3 stages (maxVUs: 30-150, exec: catalogoModeloAberto, gracefulStop: 30s)
+              * compra_modelo_fechado: Up to 30 looping VUs for 2m30s over 3 stages (gracefulRampDown: 10s, exec: compraModeloFechado, gracefulStop: 30s)
+              * admin_cadastro_produtos: 1 looping VUs for 1m30s (exec: adminCadastroProdutos, startTime: 30s, gracefulStop: 30s)
+
+
+running (0m01.0s), 000/061 VUs, 0 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [   1% ] 000/030 VUs  0m00.9s/2m30s  00.50 iters/s
+compra_modelo_fechado     [   1% ] 00/30 VUs    0m00.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      29.1s         
+
+running (0m02.0s), 001/061 VUs, 0 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [   1% ] 000/030 VUs  0m01.9s/2m30s  00.50 iters/s
+compra_modelo_fechado     [   1% ] 01/30 VUs    0m01.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      28.1s         
+
+running (0m03.0s), 004/061 VUs, 0 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [   2% ] 002/030 VUs  0m02.9s/2m30s  01.57 iters/s
+compra_modelo_fechado     [   2% ] 02/30 VUs    0m02.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      27.1s         
+
+running (0m04.0s), 005/061 VUs, 1 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [   3% ] 002/030 VUs  0m03.9s/2m30s  01.87 iters/s
+compra_modelo_fechado     [   3% ] 03/30 VUs    0m03.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      26.1s         
+
+running (0m05.0s), 007/061 VUs, 3 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [   3% ] 003/030 VUs  0m04.9s/2m30s  02.55 iters/s
+compra_modelo_fechado     [   3% ] 04/30 VUs    0m04.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      25.1s         
+
+running (0m06.0s), 008/061 VUs, 5 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [   4% ] 003/030 VUs  0m05.9s/2m30s  02.91 iters/s
+compra_modelo_fechado     [   4% ] 05/30 VUs    0m05.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      24.1s         
+
+running (0m07.0s), 009/061 VUs, 9 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [   5% ] 003/030 VUs  0m06.9s/2m30s  03.53 iters/s
+compra_modelo_fechado     [   5% ] 06/30 VUs    0m06.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      23.1s         
+
+running (0m08.0s), 013/061 VUs, 9 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [   5% ] 006/030 VUs  0m07.9s/2m30s  03.94 iters/s
+compra_modelo_fechado     [   5% ] 07/30 VUs    0m07.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      22.1s         
+
+running (0m09.0s), 013/061 VUs, 14 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [   6% ] 005/030 VUs  0m08.9s/2m30s  04.42 iters/s
+compra_modelo_fechado     [   6% ] 08/30 VUs    0m08.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      21.1s         
+
+running (0m10.0s), 014/061 VUs, 19 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [   7% ] 005/030 VUs  0m09.9s/2m30s  04.95 iters/s
+compra_modelo_fechado     [   7% ] 09/30 VUs    0m09.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      20.1s         
+
+running (0m11.0s), 016/061 VUs, 24 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [   7% ] 006/030 VUs  0m10.9s/2m30s  05.43 iters/s
+compra_modelo_fechado     [   7% ] 10/30 VUs    0m10.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      19.1s         
+
+running (0m12.0s), 019/061 VUs, 31 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [   8% ] 008/030 VUs  0m11.9s/2m30s  05.96 iters/s
+compra_modelo_fechado     [   8% ] 11/30 VUs    0m11.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      18.1s         
+
+running (0m13.0s), 022/061 VUs, 36 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [   9% ] 010/030 VUs  0m12.9s/2m30s  06.44 iters/s
+compra_modelo_fechado     [   9% ] 12/30 VUs    0m12.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      17.1s         
+
+running (0m14.0s), 024/061 VUs, 43 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [   9% ] 011/030 VUs  0m13.9s/2m30s  06.96 iters/s
+compra_modelo_fechado     [   9% ] 13/30 VUs    0m13.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      16.1s         
+
+running (0m15.0s), 024/061 VUs, 51 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  10% ] 010/030 VUs  0m14.9s/2m30s  07.45 iters/s
+compra_modelo_fechado     [  10% ] 14/30 VUs    0m14.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      15.1s         
+
+running (0m16.0s), 027/061 VUs, 59 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  11% ] 012/030 VUs  0m15.9s/2m30s  07.97 iters/s
+compra_modelo_fechado     [  11% ] 15/30 VUs    0m15.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      14.1s         
+
+running (0m17.0s), 028/061 VUs, 68 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  11% ] 012/030 VUs  0m16.9s/2m30s  08.46 iters/s
+compra_modelo_fechado     [  11% ] 16/30 VUs    0m16.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      13.1s         
+
+running (0m18.0s), 032/061 VUs, 74 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  12% ] 015/030 VUs  0m17.9s/2m30s  08.97 iters/s
+compra_modelo_fechado     [  12% ] 17/30 VUs    0m17.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      12.1s         
+
+running (0m19.0s), 033/061 VUs, 85 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  13% ] 015/030 VUs  0m18.9s/2m30s  09.46 iters/s
+compra_modelo_fechado     [  13% ] 18/30 VUs    0m18.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      11.1s         
+
+running (0m20.0s), 033/061 VUs, 98 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  13% ] 014/030 VUs  0m19.9s/2m30s  09.97 iters/s
+compra_modelo_fechado     [  13% ] 19/30 VUs    0m19.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      10.1s         
+
+running (0m21.0s), 035/061 VUs, 109 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  14% ] 015/030 VUs  0m20.9s/2m30s  10.46 iters/s
+compra_modelo_fechado     [  14% ] 20/30 VUs    0m20.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      09.1s         
+
+running (0m22.0s), 036/061 VUs, 124 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  15% ] 015/030 VUs  0m21.9s/2m30s  10.98 iters/s
+compra_modelo_fechado     [  15% ] 21/30 VUs    0m21.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      08.1s         
+
+running (0m23.0s), 042/061 VUs, 131 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  15% ] 020/030 VUs  0m22.9s/2m30s  11.47 iters/s
+compra_modelo_fechado     [  15% ] 22/30 VUs    0m22.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      07.1s         
+
+running (0m24.0s), 045/061 VUs, 142 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  16% ] 022/030 VUs  0m23.9s/2m30s  11.98 iters/s
+compra_modelo_fechado     [  16% ] 23/30 VUs    0m23.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      06.1s         
+
+running (0m25.0s), 055/063 VUs, 147 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  17% ] 031/032 VUs  0m24.9s/2m30s  12.47 iters/s
+compra_modelo_fechado     [  17% ] 24/30 VUs    0m24.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      05.1s         
+
+running (0m26.0s), 050/065 VUs, 165 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  17% ] 025/034 VUs  0m25.9s/2m30s  12.98 iters/s
+compra_modelo_fechado     [  17% ] 25/30 VUs    0m25.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      04.1s         
+
+running (0m27.0s), 052/065 VUs, 179 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  18% ] 026/034 VUs  0m26.9s/2m30s  13.47 iters/s
+compra_modelo_fechado     [  18% ] 26/30 VUs    0m26.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      03.1s         
+
+running (0m28.0s), 060/066 VUs, 186 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  19% ] 033/035 VUs  0m27.9s/2m30s  13.98 iters/s
+compra_modelo_fechado     [  19% ] 27/30 VUs    0m27.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      02.1s         
+
+running (0m29.0s), 065/068 VUs, 198 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  19% ] 037/037 VUs  0m28.9s/2m30s  14.47 iters/s
+compra_modelo_fechado     [  19% ] 28/30 VUs    0m28.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      01.1s         
+
+running (0m30.0s), 071/073 VUs, 207 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  20% ] 042/042 VUs  0m29.9s/2m30s  14.98 iters/s
+compra_modelo_fechado     [  20% ] 29/30 VUs    0m29.9s/2m30.0s
+admin_cadastro_produtos • [   0% ] waiting      00.1s         
+
+running (0m31.0s), 068/074 VUs, 231 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  21% ] 037/043 VUs  0m30.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  21% ] 30/30 VUs    0m30.9s/2m30.0s
+admin_cadastro_produtos   [   1% ] 1 VUs        0m00.9s/1m30s 
+
+running (0m32.0s), 076/076 VUs, 237 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  21% ] 045/045 VUs  0m31.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  21% ] 30/30 VUs    0m31.9s/2m30.0s
+admin_cadastro_produtos   [   2% ] 1 VUs        0m01.9s/1m30s 
+
+running (0m33.0s), 075/079 VUs, 254 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  22% ] 044/048 VUs  0m32.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  22% ] 30/30 VUs    0m32.9s/2m30.0s
+admin_cadastro_produtos   [   3% ] 1 VUs        0m02.9s/1m30s 
+
+running (0m34.0s), 082/083 VUs, 262 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  23% ] 051/052 VUs  0m33.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  23% ] 30/30 VUs    0m33.9s/2m30.0s
+admin_cadastro_produtos   [   4% ] 1 VUs        0m03.9s/1m30s 
+
+running (0m35.0s), 082/084 VUs, 277 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  23% ] 051/053 VUs  0m34.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  23% ] 30/30 VUs    0m34.9s/2m30.0s
+admin_cadastro_produtos   [   5% ] 1 VUs        0m04.9s/1m30s 
+
+running (0m36.0s), 084/085 VUs, 293 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  24% ] 053/054 VUs  0m35.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  24% ] 30/30 VUs    0m35.9s/2m30.0s
+admin_cadastro_produtos   [   7% ] 1 VUs        0m05.9s/1m30s 
+
+running (0m37.0s), 085/086 VUs, 309 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  25% ] 054/055 VUs  0m36.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  25% ] 30/30 VUs    0m36.9s/2m30.0s
+admin_cadastro_produtos   [   8% ] 1 VUs        0m06.9s/1m30s 
+
+running (0m38.0s), 087/087 VUs, 325 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  25% ] 056/056 VUs  0m37.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  25% ] 30/30 VUs    0m37.9s/2m30.0s
+admin_cadastro_produtos   [   9% ] 1 VUs        0m07.9s/1m30s 
+
+running (0m39.0s), 087/089 VUs, 340 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  26% ] 056/058 VUs  0m38.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  26% ] 30/30 VUs    0m38.9s/2m30.0s
+admin_cadastro_produtos   [  10% ] 1 VUs        0m08.9s/1m30s 
+
+running (0m40.0s), 086/089 VUs, 364 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  27% ] 055/058 VUs  0m39.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  27% ] 30/30 VUs    0m39.9s/2m30.0s
+admin_cadastro_produtos   [  11% ] 1 VUs        0m09.9s/1m30s 
+
+running (0m41.0s), 088/089 VUs, 380 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  27% ] 057/058 VUs  0m40.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  27% ] 30/30 VUs    0m40.9s/2m30.0s
+admin_cadastro_produtos   [  12% ] 1 VUs        0m10.9s/1m30s 
+
+running (0m42.0s), 089/091 VUs, 394 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  28% ] 058/060 VUs  0m41.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  28% ] 30/30 VUs    0m41.9s/2m30.0s
+admin_cadastro_produtos   [  13% ] 1 VUs        0m11.9s/1m30s 
+
+running (0m43.0s), 091/091 VUs, 411 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  29% ] 060/060 VUs  0m42.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  29% ] 30/30 VUs    0m42.9s/2m30.0s
+admin_cadastro_produtos   [  14% ] 1 VUs        0m12.9s/1m30s 
+
+running (0m44.0s), 088/092 VUs, 430 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  29% ] 057/061 VUs  0m43.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  29% ] 30/30 VUs    0m43.9s/2m30.0s
+admin_cadastro_produtos   [  15% ] 1 VUs        0m13.9s/1m30s 
+
+running (0m45.0s), 089/092 VUs, 447 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  30% ] 058/061 VUs  0m44.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  30% ] 30/30 VUs    0m44.9s/2m30.0s
+admin_cadastro_produtos   [  17% ] 1 VUs        0m14.9s/1m30s 
+
+running (0m46.0s), 090/092 VUs, 464 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  31% ] 059/061 VUs  0m45.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  31% ] 30/30 VUs    0m45.9s/2m30.0s
+admin_cadastro_produtos   [  18% ] 1 VUs        0m15.9s/1m30s 
+
+running (0m47.0s), 090/093 VUs, 483 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  31% ] 059/062 VUs  0m46.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  31% ] 30/30 VUs    0m46.9s/2m30.0s
+admin_cadastro_produtos   [  19% ] 1 VUs        0m16.9s/1m30s 
+
+running (0m48.0s), 090/093 VUs, 499 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  32% ] 059/062 VUs  0m47.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  32% ] 30/30 VUs    0m47.9s/2m30.0s
+admin_cadastro_produtos   [  20% ] 1 VUs        0m17.9s/1m30s 
+
+running (0m49.0s), 091/093 VUs, 519 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  33% ] 060/062 VUs  0m48.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  33% ] 30/30 VUs    0m48.9s/2m30.0s
+admin_cadastro_produtos   [  21% ] 1 VUs        0m18.9s/1m30s 
+
+running (0m50.0s), 091/093 VUs, 538 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  33% ] 060/062 VUs  0m49.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  33% ] 30/30 VUs    0m49.9s/2m30.0s
+admin_cadastro_produtos   [  22% ] 1 VUs        0m19.9s/1m30s 
+
+running (0m51.0s), 092/093 VUs, 556 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  34% ] 061/062 VUs  0m50.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  34% ] 30/30 VUs    0m50.9s/2m30.0s
+admin_cadastro_produtos   [  23% ] 1 VUs        0m20.9s/1m30s 
+
+running (0m52.0s), 088/094 VUs, 577 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  35% ] 057/063 VUs  0m51.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  35% ] 30/30 VUs    0m51.9s/2m30.0s
+admin_cadastro_produtos   [  24% ] 1 VUs        0m21.9s/1m30s 
+
+running (0m53.0s), 092/094 VUs, 591 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  35% ] 061/063 VUs  0m52.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  35% ] 30/30 VUs    0m52.9s/2m30.0s
+admin_cadastro_produtos   [  25% ] 1 VUs        0m22.9s/1m30s 
+
+running (0m54.0s), 091/094 VUs, 608 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  36% ] 060/063 VUs  0m53.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  36% ] 30/30 VUs    0m53.9s/2m30.0s
+admin_cadastro_produtos   [  27% ] 1 VUs        0m23.9s/1m30s 
+
+running (0m55.0s), 091/094 VUs, 628 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  37% ] 060/063 VUs  0m54.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  37% ] 30/30 VUs    0m54.9s/2m30.0s
+admin_cadastro_produtos   [  28% ] 1 VUs        0m24.9s/1m30s 
+
+running (0m56.0s), 092/094 VUs, 646 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  37% ] 061/063 VUs  0m55.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  37% ] 30/30 VUs    0m55.9s/2m30.0s
+admin_cadastro_produtos   [  29% ] 1 VUs        0m25.9s/1m30s 
+
+running (0m57.0s), 092/094 VUs, 664 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  38% ] 061/063 VUs  0m56.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  38% ] 30/30 VUs    0m56.9s/2m30.0s
+admin_cadastro_produtos   [  30% ] 1 VUs        0m26.9s/1m30s 
+
+running (0m58.0s), 094/096 VUs, 679 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  39% ] 063/065 VUs  0m57.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  39% ] 30/30 VUs    0m57.9s/2m30.0s
+admin_cadastro_produtos   [  31% ] 1 VUs        0m27.9s/1m30s 
+
+running (0m59.0s), 090/096 VUs, 703 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  39% ] 059/065 VUs  0m58.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  39% ] 30/30 VUs    0m58.9s/2m30.0s
+admin_cadastro_produtos   [  32% ] 1 VUs        0m28.9s/1m30s 
+
+running (1m00.0s), 090/096 VUs, 722 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  40% ] 059/065 VUs  0m59.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  40% ] 30/30 VUs    0m59.9s/2m30.0s
+admin_cadastro_produtos   [  33% ] 1 VUs        0m29.9s/1m30s 
+
+running (1m01.0s), 088/096 VUs, 742 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  41% ] 057/065 VUs  1m00.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  41% ] 30/30 VUs    1m00.9s/2m30.0s
+admin_cadastro_produtos   [  34% ] 1 VUs        0m30.9s/1m30s 
+
+running (1m02.0s), 091/096 VUs, 757 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  41% ] 060/065 VUs  1m01.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  41% ] 30/30 VUs    1m01.9s/2m30.0s
+admin_cadastro_produtos   [  35% ] 1 VUs        0m31.9s/1m30s 
+
+running (1m03.0s), 091/096 VUs, 776 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  42% ] 060/065 VUs  1m02.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  42% ] 30/30 VUs    1m02.9s/2m30.0s
+admin_cadastro_produtos   [  37% ] 1 VUs        0m32.9s/1m30s 
+
+running (1m04.0s), 092/096 VUs, 794 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  43% ] 061/065 VUs  1m03.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  43% ] 30/30 VUs    1m03.9s/2m30.0s
+admin_cadastro_produtos   [  38% ] 1 VUs        0m33.9s/1m30s 
+
+running (1m05.0s), 093/096 VUs, 810 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  43% ] 062/065 VUs  1m04.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  43% ] 30/30 VUs    1m04.9s/2m30.0s
+admin_cadastro_produtos   [  39% ] 1 VUs        0m34.9s/1m30s 
+
+running (1m06.0s), 093/096 VUs, 828 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  44% ] 062/065 VUs  1m05.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  44% ] 30/30 VUs    1m05.9s/2m30.0s
+admin_cadastro_produtos   [  40% ] 1 VUs        0m35.9s/1m30s 
+
+running (1m07.0s), 091/096 VUs, 848 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  45% ] 060/065 VUs  1m06.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  45% ] 30/30 VUs    1m06.9s/2m30.0s
+admin_cadastro_produtos   [  41% ] 1 VUs        0m36.9s/1m30s 
+
+running (1m08.0s), 093/096 VUs, 866 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  45% ] 062/065 VUs  1m07.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  45% ] 30/30 VUs    1m07.9s/2m30.0s
+admin_cadastro_produtos   [  42% ] 1 VUs        0m37.9s/1m30s 
+
+running (1m09.0s), 093/096 VUs, 885 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  46% ] 062/065 VUs  1m08.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  46% ] 30/30 VUs    1m08.9s/2m30.0s
+admin_cadastro_produtos   [  43% ] 1 VUs        0m38.9s/1m30s 
+
+running (1m10.0s), 092/096 VUs, 904 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  47% ] 061/065 VUs  1m09.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  47% ] 30/30 VUs    1m09.9s/2m30.0s
+admin_cadastro_produtos   [  44% ] 1 VUs        0m39.9s/1m30s 
+
+running (1m11.0s), 090/096 VUs, 926 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  47% ] 059/065 VUs  1m10.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  47% ] 30/30 VUs    1m10.9s/2m30.0s
+admin_cadastro_produtos   [  45% ] 1 VUs        0m40.9s/1m30s 
+
+running (1m12.0s), 092/096 VUs, 939 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  48% ] 061/065 VUs  1m11.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  48% ] 30/30 VUs    1m11.9s/2m30.0s
+admin_cadastro_produtos   [  47% ] 1 VUs        0m41.9s/1m30s 
+
+running (1m13.0s), 091/096 VUs, 961 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  49% ] 060/065 VUs  1m12.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  49% ] 30/30 VUs    1m12.9s/2m30.0s
+admin_cadastro_produtos   [  48% ] 1 VUs        0m42.9s/1m30s 
+
+running (1m14.0s), 093/096 VUs, 979 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  49% ] 062/065 VUs  1m13.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  49% ] 30/30 VUs    1m13.9s/2m30.0s
+admin_cadastro_produtos   [  49% ] 1 VUs        0m43.9s/1m30s 
+
+running (1m15.0s), 091/096 VUs, 997 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  50% ] 060/065 VUs  1m14.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  50% ] 30/30 VUs    1m14.9s/2m30.0s
+admin_cadastro_produtos   [  50% ] 1 VUs        0m44.9s/1m30s 
+
+running (1m16.0s), 092/096 VUs, 1015 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  51% ] 061/065 VUs  1m15.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  51% ] 30/30 VUs    1m15.9s/2m30.0s
+admin_cadastro_produtos   [  51% ] 1 VUs        0m45.9s/1m30s 
+
+running (1m17.0s), 093/096 VUs, 1032 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  51% ] 062/065 VUs  1m16.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  51% ] 30/30 VUs    1m16.9s/2m30.0s
+admin_cadastro_produtos   [  52% ] 1 VUs        0m46.9s/1m30s 
+
+running (1m18.0s), 093/096 VUs, 1053 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  52% ] 062/065 VUs  1m17.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  52% ] 30/30 VUs    1m17.9s/2m30.0s
+admin_cadastro_produtos   [  53% ] 1 VUs        0m47.9s/1m30s 
+
+running (1m19.0s), 092/096 VUs, 1071 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  53% ] 061/065 VUs  1m18.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  53% ] 30/30 VUs    1m18.9s/2m30.0s
+admin_cadastro_produtos   [  54% ] 1 VUs        0m48.9s/1m30s 
+
+running (1m20.0s), 092/096 VUs, 1092 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  53% ] 061/065 VUs  1m19.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  53% ] 30/30 VUs    1m19.9s/2m30.0s
+admin_cadastro_produtos   [  55% ] 1 VUs        0m49.9s/1m30s 
+
+running (1m21.0s), 092/096 VUs, 1110 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  54% ] 061/065 VUs  1m20.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  54% ] 30/30 VUs    1m20.9s/2m30.0s
+admin_cadastro_produtos   [  57% ] 1 VUs        0m50.9s/1m30s 
+
+running (1m22.0s), 093/096 VUs, 1127 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  55% ] 062/065 VUs  1m21.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  55% ] 30/30 VUs    1m21.9s/2m30.0s
+admin_cadastro_produtos   [  58% ] 1 VUs        0m51.9s/1m30s 
+
+running (1m23.0s), 093/096 VUs, 1145 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  55% ] 062/065 VUs  1m22.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  55% ] 30/30 VUs    1m22.9s/2m30.0s
+admin_cadastro_produtos   [  59% ] 1 VUs        0m52.9s/1m30s 
+
+running (1m24.0s), 093/096 VUs, 1163 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  56% ] 062/065 VUs  1m23.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  56% ] 30/30 VUs    1m23.9s/2m30.0s
+admin_cadastro_produtos   [  60% ] 1 VUs        0m53.9s/1m30s 
+
+running (1m25.0s), 092/096 VUs, 1182 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  57% ] 061/065 VUs  1m24.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  57% ] 30/30 VUs    1m24.9s/2m30.0s
+admin_cadastro_produtos   [  61% ] 1 VUs        0m54.9s/1m30s 
+
+running (1m26.0s), 092/096 VUs, 1201 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  57% ] 061/065 VUs  1m25.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  57% ] 30/30 VUs    1m25.9s/2m30.0s
+admin_cadastro_produtos   [  62% ] 1 VUs        0m55.9s/1m30s 
+
+running (1m27.0s), 091/096 VUs, 1219 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  58% ] 060/065 VUs  1m26.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  58% ] 30/30 VUs    1m26.9s/2m30.0s
+admin_cadastro_produtos   [  63% ] 1 VUs        0m56.9s/1m30s 
+
+running (1m28.0s), 093/096 VUs, 1238 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  59% ] 062/065 VUs  1m27.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  59% ] 30/30 VUs    1m27.9s/2m30.0s
+admin_cadastro_produtos   [  64% ] 1 VUs        0m57.9s/1m30s 
+
+running (1m29.0s), 092/096 VUs, 1259 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  59% ] 061/065 VUs  1m28.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  59% ] 30/30 VUs    1m28.9s/2m30.0s
+admin_cadastro_produtos   [  65% ] 1 VUs        0m58.9s/1m30s 
+
+running (1m30.0s), 093/096 VUs, 1275 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  60% ] 062/065 VUs  1m29.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  60% ] 30/30 VUs    1m29.9s/2m30.0s
+admin_cadastro_produtos   [  67% ] 1 VUs        0m59.9s/1m30s 
+
+running (1m31.0s), 093/096 VUs, 1293 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  61% ] 062/065 VUs  1m30.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  61% ] 30/30 VUs    1m30.9s/2m30.0s
+admin_cadastro_produtos   [  68% ] 1 VUs        1m00.9s/1m30s 
+
+running (1m32.0s), 092/096 VUs, 1312 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  61% ] 061/065 VUs  1m31.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  61% ] 30/30 VUs    1m31.9s/2m30.0s
+admin_cadastro_produtos   [  69% ] 1 VUs        1m01.9s/1m30s 
+
+running (1m33.0s), 089/096 VUs, 1333 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  62% ] 058/065 VUs  1m32.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  62% ] 30/30 VUs    1m32.9s/2m30.0s
+admin_cadastro_produtos   [  70% ] 1 VUs        1m02.9s/1m30s 
+
+running (1m34.0s), 090/096 VUs, 1352 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  63% ] 059/065 VUs  1m33.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  63% ] 30/30 VUs    1m33.9s/2m30.0s
+admin_cadastro_produtos   [  71% ] 1 VUs        1m03.9s/1m30s 
+
+running (1m35.0s), 090/096 VUs, 1368 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  63% ] 059/065 VUs  1m34.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  63% ] 30/30 VUs    1m34.9s/2m30.0s
+admin_cadastro_produtos   [  72% ] 1 VUs        1m04.9s/1m30s 
+
+running (1m36.0s), 094/096 VUs, 1383 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  64% ] 063/065 VUs  1m35.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  64% ] 30/30 VUs    1m35.9s/2m30.0s
+admin_cadastro_produtos   [  73% ] 1 VUs        1m05.9s/1m30s 
+
+running (1m37.0s), 092/096 VUs, 1406 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  65% ] 061/065 VUs  1m36.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  65% ] 30/30 VUs    1m36.9s/2m30.0s
+admin_cadastro_produtos   [  74% ] 1 VUs        1m06.9s/1m30s 
+
+running (1m38.0s), 094/096 VUs, 1424 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  65% ] 063/065 VUs  1m37.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  65% ] 30/30 VUs    1m37.9s/2m30.0s
+admin_cadastro_produtos   [  75% ] 1 VUs        1m07.9s/1m30s 
+
+running (1m39.0s), 092/096 VUs, 1444 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  66% ] 061/065 VUs  1m38.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  66% ] 30/30 VUs    1m38.9s/2m30.0s
+admin_cadastro_produtos   [  77% ] 1 VUs        1m08.9s/1m30s 
+
+running (1m40.0s), 092/096 VUs, 1462 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  67% ] 061/065 VUs  1m39.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  67% ] 30/30 VUs    1m39.9s/2m30.0s
+admin_cadastro_produtos   [  78% ] 1 VUs        1m09.9s/1m30s 
+
+running (1m41.0s), 093/096 VUs, 1480 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  67% ] 062/065 VUs  1m40.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  67% ] 30/30 VUs    1m40.9s/2m30.0s
+admin_cadastro_produtos   [  79% ] 1 VUs        1m10.9s/1m30s 
+
+running (1m42.0s), 090/096 VUs, 1500 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  68% ] 059/065 VUs  1m41.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  68% ] 30/30 VUs    1m41.9s/2m30.0s
+admin_cadastro_produtos   [  80% ] 1 VUs        1m11.9s/1m30s 
+
+running (1m43.0s), 092/096 VUs, 1517 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  69% ] 061/065 VUs  1m42.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  69% ] 30/30 VUs    1m42.9s/2m30.0s
+admin_cadastro_produtos   [  81% ] 1 VUs        1m12.9s/1m30s 
+
+running (1m44.0s), 092/096 VUs, 1534 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  69% ] 061/065 VUs  1m43.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  69% ] 30/30 VUs    1m43.9s/2m30.0s
+admin_cadastro_produtos   [  82% ] 1 VUs        1m13.9s/1m30s 
+
+running (1m45.0s), 091/096 VUs, 1552 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  70% ] 060/065 VUs  1m44.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  70% ] 30/30 VUs    1m44.9s/2m30.0s
+admin_cadastro_produtos   [  83% ] 1 VUs        1m14.9s/1m30s 
+
+running (1m46.0s), 092/096 VUs, 1572 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  71% ] 061/065 VUs  1m45.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  71% ] 30/30 VUs    1m45.9s/2m30.0s
+admin_cadastro_produtos   [  84% ] 1 VUs        1m15.9s/1m30s 
+
+running (1m47.0s), 092/096 VUs, 1593 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  71% ] 061/065 VUs  1m46.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  71% ] 30/30 VUs    1m46.9s/2m30.0s
+admin_cadastro_produtos   [  85% ] 1 VUs        1m16.9s/1m30s 
+
+running (1m48.0s), 094/096 VUs, 1610 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  72% ] 063/065 VUs  1m47.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  72% ] 30/30 VUs    1m47.9s/2m30.0s
+admin_cadastro_produtos   [  87% ] 1 VUs        1m17.9s/1m30s 
+
+running (1m49.0s), 094/096 VUs, 1628 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  73% ] 063/065 VUs  1m48.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  73% ] 30/30 VUs    1m48.9s/2m30.0s
+admin_cadastro_produtos   [  88% ] 1 VUs        1m18.9s/1m30s 
+
+running (1m50.0s), 092/096 VUs, 1648 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  73% ] 061/065 VUs  1m49.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  73% ] 30/30 VUs    1m49.9s/2m30.0s
+admin_cadastro_produtos   [  89% ] 1 VUs        1m19.9s/1m30s 
+
+running (1m51.0s), 091/096 VUs, 1667 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  74% ] 060/065 VUs  1m50.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  74% ] 30/30 VUs    1m50.9s/2m30.0s
+admin_cadastro_produtos   [  90% ] 1 VUs        1m20.9s/1m30s 
+
+running (1m52.0s), 093/096 VUs, 1682 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  75% ] 062/065 VUs  1m51.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  75% ] 30/30 VUs    1m51.9s/2m30.0s
+admin_cadastro_produtos   [  91% ] 1 VUs        1m21.9s/1m30s 
+
+running (1m53.0s), 089/096 VUs, 1703 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  75% ] 058/065 VUs  1m52.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  75% ] 30/30 VUs    1m52.9s/2m30.0s
+admin_cadastro_produtos   [  92% ] 1 VUs        1m22.9s/1m30s 
+
+running (1m54.0s), 091/096 VUs, 1720 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  76% ] 060/065 VUs  1m53.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  76% ] 30/30 VUs    1m53.9s/2m30.0s
+admin_cadastro_produtos   [  93% ] 1 VUs        1m23.9s/1m30s 
+
+running (1m55.0s), 095/096 VUs, 1733 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  77% ] 064/065 VUs  1m54.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  77% ] 30/30 VUs    1m54.9s/2m30.0s
+admin_cadastro_produtos   [  94% ] 1 VUs        1m24.9s/1m30s 
+
+running (1m56.0s), 090/096 VUs, 1762 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  77% ] 059/065 VUs  1m55.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  77% ] 30/30 VUs    1m55.9s/2m30.0s
+admin_cadastro_produtos   [  95% ] 1 VUs        1m25.9s/1m30s 
+
+running (1m57.0s), 093/096 VUs, 1776 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  78% ] 062/065 VUs  1m56.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  78% ] 30/30 VUs    1m56.9s/2m30.0s
+admin_cadastro_produtos   [  97% ] 1 VUs        1m26.9s/1m30s 
+
+running (1m58.0s), 093/096 VUs, 1797 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  79% ] 062/065 VUs  1m57.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  79% ] 30/30 VUs    1m57.9s/2m30.0s
+admin_cadastro_produtos   [  98% ] 1 VUs        1m27.9s/1m30s 
+
+running (1m59.0s), 090/096 VUs, 1819 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  79% ] 059/065 VUs  1m58.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  79% ] 30/30 VUs    1m58.9s/2m30.0s
+admin_cadastro_produtos   [  99% ] 1 VUs        1m28.9s/1m30s 
+
+running (2m00.0s), 090/096 VUs, 1835 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  80% ] 059/065 VUs  1m59.9s/2m30s  15.00 iters/s
+compra_modelo_fechado     [  80% ] 30/30 VUs    1m59.9s/2m30.0s
+admin_cadastro_produtos   [ 100% ] 1 VUs        1m29.9s/1m30s 
+
+running (2m01.0s), 091/096 VUs, 1851 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  81% ] 060/065 VUs  2m00.9s/2m30s  14.54 iters/s
+compra_modelo_fechado     [  81% ] 30/30 VUs    2m00.9s/2m30.0s
+admin_cadastro_produtos ↓ [ 100% ] 1 VUs        1m30s         
+
+running (2m02.0s), 091/096 VUs, 1868 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  81% ] 061/065 VUs  2m01.9s/2m30s  14.02 iters/s
+compra_modelo_fechado     [  81% ] 30/30 VUs    2m01.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m03.0s), 088/096 VUs, 1885 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  82% ] 059/065 VUs  2m02.9s/2m30s  13.55 iters/s
+compra_modelo_fechado     [  82% ] 29/30 VUs    2m02.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m04.0s), 085/096 VUs, 1906 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  83% ] 056/065 VUs  2m03.9s/2m30s  13.02 iters/s
+compra_modelo_fechado     [  83% ] 29/30 VUs    2m03.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m05.0s), 083/096 VUs, 1926 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  83% ] 054/065 VUs  2m04.9s/2m30s  12.55 iters/s
+compra_modelo_fechado     [  83% ] 29/30 VUs    2m04.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m06.0s), 079/096 VUs, 1948 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  84% ] 050/065 VUs  2m05.9s/2m30s  12.02 iters/s
+compra_modelo_fechado     [  84% ] 29/30 VUs    2m05.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m07.0s), 080/096 VUs, 1962 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  85% ] 052/065 VUs  2m06.9s/2m30s  11.51 iters/s
+compra_modelo_fechado     [  85% ] 28/30 VUs    2m06.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m08.0s), 075/096 VUs, 1978 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  85% ] 047/065 VUs  2m07.9s/2m30s  11.02 iters/s
+compra_modelo_fechado     [  85% ] 28/30 VUs    2m07.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m09.0s), 074/096 VUs, 1991 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  86% ] 047/065 VUs  2m08.9s/2m30s  10.51 iters/s
+compra_modelo_fechado     [  86% ] 27/30 VUs    2m08.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m10.0s), 069/096 VUs, 2008 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  87% ] 044/065 VUs  2m09.9s/2m30s  10.02 iters/s
+compra_modelo_fechado     [  87% ] 25/30 VUs    2m09.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m11.0s), 069/096 VUs, 2020 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  87% ] 045/065 VUs  2m10.9s/2m30s  09.51 iters/s
+compra_modelo_fechado     [  87% ] 24/30 VUs    2m10.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m12.0s), 065/096 VUs, 2035 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  88% ] 041/065 VUs  2m11.9s/2m30s  09.03 iters/s
+compra_modelo_fechado     [  88% ] 24/30 VUs    2m11.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m13.0s), 060/096 VUs, 2052 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  89% ] 036/065 VUs  2m12.9s/2m30s  08.51 iters/s
+compra_modelo_fechado     [  89% ] 24/30 VUs    2m12.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m14.0s), 057/096 VUs, 2065 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  89% ] 035/065 VUs  2m13.9s/2m30s  08.03 iters/s
+compra_modelo_fechado     [  89% ] 22/30 VUs    2m13.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m15.0s), 048/096 VUs, 2088 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  90% ] 029/065 VUs  2m14.9s/2m30s  07.52 iters/s
+compra_modelo_fechado     [  90% ] 19/30 VUs    2m14.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m16.0s), 043/096 VUs, 2101 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  91% ] 024/065 VUs  2m15.9s/2m30s  07.04 iters/s
+compra_modelo_fechado     [  91% ] 19/30 VUs    2m15.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m17.0s), 039/096 VUs, 2112 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  91% ] 020/065 VUs  2m16.9s/2m30s  06.52 iters/s
+compra_modelo_fechado     [  91% ] 19/30 VUs    2m16.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m18.0s), 036/096 VUs, 2122 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  92% ] 017/065 VUs  2m17.9s/2m30s  06.04 iters/s
+compra_modelo_fechado     [  92% ] 19/30 VUs    2m17.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m19.0s), 035/096 VUs, 2129 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  93% ] 018/065 VUs  2m18.9s/2m30s  05.52 iters/s
+compra_modelo_fechado     [  93% ] 17/30 VUs    2m18.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m20.0s), 024/096 VUs, 2147 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  93% ] 008/065 VUs  2m19.9s/2m30s  05.05 iters/s
+compra_modelo_fechado     [  93% ] 16/30 VUs    2m19.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m21.0s), 021/096 VUs, 2156 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  94% ] 006/065 VUs  2m20.9s/2m30s  04.53 iters/s
+compra_modelo_fechado     [  94% ] 15/30 VUs    2m20.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m22.0s), 021/096 VUs, 2161 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  95% ] 007/065 VUs  2m21.9s/2m30s  04.06 iters/s
+compra_modelo_fechado     [  95% ] 14/30 VUs    2m21.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m23.0s), 017/096 VUs, 2172 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  95% ] 006/065 VUs  2m22.9s/2m30s  03.53 iters/s
+compra_modelo_fechado     [  95% ] 11/30 VUs    2m22.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m24.0s), 014/096 VUs, 2179 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  96% ] 004/065 VUs  2m23.9s/2m30s  03.08 iters/s
+compra_modelo_fechado     [  96% ] 10/30 VUs    2m23.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m25.0s), 012/096 VUs, 2184 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  97% ] 003/065 VUs  2m24.9s/2m30s  02.55 iters/s
+compra_modelo_fechado     [  97% ] 09/30 VUs    2m24.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m26.0s), 012/096 VUs, 2186 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  97% ] 003/065 VUs  2m25.9s/2m30s  02.12 iters/s
+compra_modelo_fechado     [  97% ] 09/30 VUs    2m25.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m27.0s), 011/096 VUs, 2189 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  98% ] 003/065 VUs  2m26.9s/2m30s  01.57 iters/s
+compra_modelo_fechado     [  98% ] 08/30 VUs    2m26.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m28.0s), 009/096 VUs, 2192 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  99% ] 002/065 VUs  2m27.9s/2m30s  01.21 iters/s
+compra_modelo_fechado     [  99% ] 07/30 VUs    2m27.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m29.0s), 008/096 VUs, 2195 complete and 0 interrupted iterations
+catalogo_modelo_aberto    [  99% ] 001/065 VUs  2m28.9s/2m30s  01.21 iters/s
+compra_modelo_fechado     [  99% ] 07/30 VUs    2m28.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m30.0s), 007/096 VUs, 2196 complete and 0 interrupted iterations
+catalogo_modelo_aberto  ✗ [  99% ] 000/065 VUs  2m29.0s/2m30s  01.21 iters/s
+compra_modelo_fechado     [ 100% ] 07/30 VUs    2m29.9s/2m30.0s
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m31.0s), 004/096 VUs, 2199 complete and 0 interrupted iterations
+catalogo_modelo_aberto  ✗ [  99% ] 000/065 VUs  2m29.0s/2m30s  01.21 iters/s
+compra_modelo_fechado   ↓ [ 100% ] 07/30 VUs    2m30s         
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m32.0s), 003/096 VUs, 2200 complete and 0 interrupted iterations
+catalogo_modelo_aberto  ✗ [  99% ] 000/065 VUs  2m29.0s/2m30s  01.21 iters/s
+compra_modelo_fechado   ↓ [ 100% ] 07/30 VUs    2m30s         
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m33.0s), 002/096 VUs, 2201 complete and 0 interrupted iterations
+catalogo_modelo_aberto  ✗ [  99% ] 000/065 VUs  2m29.0s/2m30s  01.21 iters/s
+compra_modelo_fechado   ↓ [ 100% ] 07/30 VUs    2m30s         
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m34.0s), 001/096 VUs, 2202 complete and 0 interrupted iterations
+catalogo_modelo_aberto  ✗ [  99% ] 000/065 VUs  2m29.0s/2m30s  01.21 iters/s
+compra_modelo_fechado   ↓ [ 100% ] 07/30 VUs    2m30s         
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m35.0s), 001/096 VUs, 2202 complete and 0 interrupted iterations
+catalogo_modelo_aberto  ✗ [  99% ] 000/065 VUs  2m29.0s/2m30s  01.21 iters/s
+compra_modelo_fechado   ↓ [ 100% ] 07/30 VUs    2m30s         
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m36.0s), 001/096 VUs, 2202 complete and 0 interrupted iterations
+catalogo_modelo_aberto  ✗ [  99% ] 000/065 VUs  2m29.0s/2m30s  01.21 iters/s
+compra_modelo_fechado   ↓ [ 100% ] 07/30 VUs    2m30s         
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m37.0s), 001/096 VUs, 2202 complete and 0 interrupted iterations
+catalogo_modelo_aberto  ✗ [  99% ] 000/065 VUs  2m29.0s/2m30s  01.21 iters/s
+compra_modelo_fechado   ↓ [ 100% ] 07/30 VUs    2m30s         
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+running (2m38.0s), 001/096 VUs, 2202 complete and 0 interrupted iterations
+catalogo_modelo_aberto  ✗ [  99% ] 000/065 VUs  2m29.0s/2m30s  01.21 iters/s
+compra_modelo_fechado   ↓ [ 100% ] 07/30 VUs    2m30s         
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✗ 'rate>0.95' rate=94.56%
+
+    erros_aplicacao
+    ✗ 'rate<0.01' rate=4.73%
+
+    http_req_duration
+    ✗ 'avg<400' avg=457.37ms
+    ✗ 'p(95)<1000' p(95)=2.01s
+
+      {endpoint:GET /auth/me}
+      ✓ 'avg<400' avg=2.81ms
+
+      {endpoint:GET /cart}
+      ✓ 'avg<400' avg=3.25ms
+
+      {endpoint:GET /categories/{id}}
+      ✓ 'avg<400' avg=3.29ms
+
+      {endpoint:GET /orders}
+      ✓ 'avg<400' avg=61.91ms
+
+      {endpoint:GET /orders/{id}}
+      ✓ 'avg<400' avg=4.59ms
+
+      {endpoint:GET /products}
+      ✗ 'avg<400' avg=731.22ms
+
+      {endpoint:GET /products/{id}}
+      ✓ 'avg<400' avg=3.07ms
+
+      {endpoint:GET /products/{id}/stock}
+      ✓ 'avg<400' avg=3.25ms
+
+      {endpoint:GET /search/products}
+      ✗ 'avg<400' avg=1.76s
+
+      {endpoint:PATCH /products/{id}}
+      ✓ 'avg<400' avg=4.04ms
+
+      {endpoint:POST /auth/login}
+      ✓ 'avg<400' avg=27.88ms
+
+      {endpoint:POST /auth/register}
+      ✓ 'avg<400' avg=32.25ms
+
+      {endpoint:POST /cart/items}
+      ✓ 'avg<400' avg=3.34ms
+
+      {endpoint:POST /orders}
+      ✓ 'avg<400' avg=61.3ms
+
+      {endpoint:POST /products}
+      ✓ 'avg<400' avg=2.32ms
+
+    http_req_failed
+    ✗ 'rate<0.01' rate=4.73%
+
+      {endpoint:GET /auth/me}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {endpoint:GET /cart}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {endpoint:GET /categories/{id}}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {endpoint:GET /orders}
+      ✗ 'rate<0.01' rate=30.43%
+
+      {endpoint:GET /orders/{id}}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {endpoint:GET /products}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {endpoint:GET /products/{id}}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {endpoint:GET /products/{id}/stock}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {endpoint:GET /search/products}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {endpoint:PATCH /products/{id}}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {endpoint:POST /auth/login}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {endpoint:POST /auth/register}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {endpoint:POST /cart/items}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {endpoint:POST /orders}
+      ✗ 'rate<0.01' rate=89.61%
+
+      {endpoint:POST /products}
+      ✓ 'rate<0.01' rate=0.00%
+
+    tempo_busca_produtos
+    ✗ 'avg<400' avg=1.76s
+
+    tempo_criacao_pedido
+    ✓ 'avg<400' avg=61.3ms
+
+    tempo_listagem_pedidos
+    ✓ 'avg<400' avg=61.91ms
+
+    tempo_listagem_produtos
+    ✗ 'avg<400' avg=731.22ms
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 18290  115.559553/s
+    checks_succeeded...: 94.56% 17296 out of 18290
+    checks_failed......: 5.43%  994 out of 18290
+
+    ✓ login: status 200
+    ✓ login: retorna token
+    ✓ setup: categorias carregadas
+    ✓ cadastro: status 201
+    ✓ cadastro: retorna o e-mail cadastrado
+    ✓ produtos: status 200
+    ✓ produtos: retorna lista paginada
+    ✓ busca: status 200
+    ✓ busca: retorna lista
+    ✓ estoque: status 200
+    ✓ estoque: valor numérico
+    ✓ categoria: status 200
+    ✓ produto: status 200
+    ✓ carrinho: item adicionado (201)
+    ✓ carrinho: status 200
+    ✓ carrinho: possui itens
+    ✗ pedido: status 201
+      ↳  10% — ✓ 43 / ✗ 371
+    ✗ pedido: criado como PENDING
+      ↳  10% — ✓ 43 / ✗ 371
+    ✗ pedidos: status 200
+      ↳  69% — ✓ 288 / ✗ 126
+    ✗ pedidos: retorna lista
+      ↳  69% — ✓ 288 / ✗ 126
+    ✓ pedido: consulta 200
+    ✓ auth/me: status 200
+    ✓ cadastro produto: status 201
+    ✓ cadastro produto: nome salvo
+    ✓ atualizar produto: status 200
+
+    CUSTOM
+    erros_aplicacao...........................: 4.73%  497 out of 10487
+    pedidos_criados...........................: 43     0.271682/s
+    produtos_cadastrados......................: 25     0.157955/s
+    tempo_busca_produtos......................: avg=1.76s    min=51.03ms  med=2s       max=2.06s    p(90)=2.02s    p(95)=2.03s   
+    tempo_criacao_pedido......................: avg=61.3ms   min=46.53ms  med=57.68ms  max=105.77ms p(90)=75.28ms  p(95)=84.05ms 
+    tempo_listagem_pedidos....................: avg=61.91ms  min=50.34ms  med=58.07ms  max=110.31ms p(90)=78.31ms  p(95)=86.64ms 
+    tempo_listagem_produtos...................: avg=731.22ms min=50.56ms  med=802.61ms max=859.08ms p(90)=823.95ms p(95)=830.79ms
+    usuarios_cadastrados......................: 414    2.615727/s
+
+    HTTP
+    http_req_duration.........................: avg=457.37ms min=0s       med=30.45ms  max=2.06s    p(90)=2s       p(95)=2.01s   
+      { endpoint:GET /auth/me }...............: avg=2.81ms   min=349µs    med=1.12ms   max=21.76ms  p(90)=3.65ms   p(95)=16.28ms 
+      { endpoint:GET /cart }..................: avg=3.25ms   min=0s       med=1.3ms    max=51.18ms  p(90)=10.16ms  p(95)=17.94ms 
+      { endpoint:GET /categories/{id} }.......: avg=3.29ms   min=0s       med=932.05µs max=43.75ms  p(90)=11.77ms  p(95)=20.47ms 
+      { endpoint:GET /orders }................: avg=61.91ms  min=50.34ms  med=58.07ms  max=110.31ms p(90)=78.31ms  p(95)=86.64ms 
+      { endpoint:GET /orders/{id} }...........: avg=4.59ms   min=342µs    med=1.53ms   max=28.72ms  p(90)=18.27ms  p(95)=25.09ms 
+      { endpoint:GET /products }..............: avg=731.22ms min=50.56ms  med=802.61ms max=859.08ms p(90)=823.95ms p(95)=830.79ms
+      { endpoint:GET /products/{id} }.........: avg=3.07ms   min=0s       med=969.3µs  max=44.22ms  p(90)=8.42ms   p(95)=19.49ms 
+      { endpoint:GET /products/{id}/stock }...: avg=3.25ms   min=0s       med=922.65µs max=38.79ms  p(90)=12.19ms  p(95)=19.82ms 
+      { endpoint:GET /search/products }.......: avg=1.76s    min=51.03ms  med=2s       max=2.06s    p(90)=2.02s    p(95)=2.03s   
+      { endpoint:PATCH /products/{id} }.......: avg=4.04ms   min=418.3µs  med=1.95ms   max=22.04ms  p(90)=11.55ms  p(95)=15.29ms 
+      { endpoint:POST /auth/login }...........: avg=27.88ms  min=3.04ms   med=29.35ms  max=71.9ms   p(90)=35.76ms  p(95)=39.93ms 
+      { endpoint:POST /auth/register }........: avg=32.25ms  min=5.64ms   med=32.04ms  max=93.62ms  p(90)=44.06ms  p(95)=49.71ms 
+      { endpoint:POST /cart/items }...........: avg=3.34ms   min=0s       med=1.62ms   max=36.93ms  p(90)=8.39ms   p(95)=16.55ms 
+      { endpoint:POST /orders }...............: avg=61.3ms   min=46.53ms  med=57.68ms  max=105.77ms p(90)=75.28ms  p(95)=84.05ms 
+      { endpoint:POST /products }.............: avg=2.32ms   min=511.29µs med=1.64ms   max=22.45ms  p(90)=1.92ms   p(95)=1.95ms  
+      { expected_response:true }..............: avg=477.07ms min=0s       med=25.56ms  max=2.06s    p(90)=2s       p(95)=2.01s   
+    http_req_failed...........................: 4.73%  497 out of 10489
+      { endpoint:GET /auth/me }...............: 0.00%  0 out of 25
+      { endpoint:GET /cart }..................: 0.00%  0 out of 414
+      { endpoint:GET /categories/{id} }.......: 0.00%  0 out of 1764
+      { endpoint:GET /orders }................: 30.43% 126 out of 414
+      { endpoint:GET /orders/{id} }...........: 0.00%  0 out of 43
+      { endpoint:GET /products }..............: 0.00%  0 out of 2178
+      { endpoint:GET /products/{id} }.........: 0.00%  0 out of 414
+      { endpoint:GET /products/{id}/stock }...: 0.00%  0 out of 1764
+      { endpoint:GET /search/products }.......: 0.00%  0 out of 1764
+      { endpoint:PATCH /products/{id} }.......: 0.00%  0 out of 25
+      { endpoint:POST /auth/login }...........: 0.00%  0 out of 415
+      { endpoint:POST /auth/register }........: 0.00%  0 out of 414
+      { endpoint:POST /cart/items }...........: 0.00%  0 out of 414
+      { endpoint:POST /orders }...............: 89.61% 371 out of 414
+      { endpoint:POST /products }.............: 0.00%  0 out of 25
+    http_reqs.................................: 10489  66.271413/s
+
+    EXECUTION
+    dropped_iterations........................: 35     0.221136/s
+    iteration_duration........................: avg=4.71s    min=825.67ms med=4.05s    max=11.71s   p(90)=8.9s     p(95)=9.61s   
+    iterations................................: 2203   13.918955/s
+    vus.......................................: 1      min=0            max=95
+    vus_max...................................: 96     min=61           max=96
+
+    NETWORK
+    data_received.............................: 11 MB  69 kB/s
+    data_sent.................................: 1.7 MB 11 kB/s
+
+
+
+
+running (2m38.3s), 000/096 VUs, 2203 complete and 0 interrupted iterations
+catalogo_modelo_aberto  ✗ [  99% ] 000/065 VUs  2m29.0s/2m30s  01.21 iters/s
+compra_modelo_fechado   ✓ [ 100% ] 00/30 VUs    2m30s         
+admin_cadastro_produtos ✓ [ 100% ] 1 VUs        1m30s         
+time="2026-12-12T13:55:02-03:00" level=error msg="thresholds on metrics 'checks, erros_aplicacao, http_req_duration, http_req_duration{endpoint:GET /products}, http_req_duration{endpoint:GET /search/products}, http_req_failed, http_req_failed{endpoint:GET /orders}, http_req_failed{endpoint:POST /orders}, tempo_busca_produtos, tempo_listagem_produtos' have been crossed"
